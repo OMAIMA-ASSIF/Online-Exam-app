@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91915823598",
+    "project_id": "exams-online-cdc33",
+    "storage_bucket": "exams-online-cdc33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91915823598:android:7364df12a574bbf47e06ff",
+        "android_client_info": {
+          "package_name": "com.example.onlineexammobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQV9MbJq-QLHRxdo1Zd3fi7yK0qcLpK3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
